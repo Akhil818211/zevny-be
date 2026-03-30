@@ -1,0 +1,1 @@
+echo web: daphne core.asgi:application > Procfile
