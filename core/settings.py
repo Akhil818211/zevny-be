@@ -26,6 +26,9 @@ SECRET_KEY = 'django-insecure-s^k=sf*8(gd3dlz@s_^byep@dgc0$pwp%fvl%=!-d96b94&7ft
 DEBUG = True
 
 ALLOWED_HOSTS = ['*']
+
+CORS_ALLOW_ALL_ORIGINS = True
+
 STATIC_ROOT = 'staticfiles'
 
 
